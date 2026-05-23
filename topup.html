@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Up - B-GAMES</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    /* Style tambahan khusus halaman Top Up agar lebih rapi */
+    .grid-topup {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .nominal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 12px;
+      margin-top: 15px;
+    }
+    .nominal-item {
+      border: 1px solid #ddd;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.2s;
+      background: #fafafa;
+    }
+    .nominal-item:hover {
+      border-color: #007bff;
+      background: #f0f7ff;
+    }
+    .nominal-item h4 { font-size: 14px; margin-bottom: 5px; }
+    .nominal-item p { font-size: 12px; color: #666; font-weight: bold; }
+    
+    @media(max-width: 900px) {
+      .grid-topup { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+        <img src="asset/logo.png" alt="logo">
+      <div>
+        <h2>B-GAMES</h2>
+        <p>TOP UP GAME</p>
+      </div>
+    </div>
+
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="topup.html" class="active">Top Up</a>
+      <a href="#">Promo</a>
+      <a href="#">Riwayat</a>
+      <a href="helpcenter.html">Bantuan</a>
+    </nav>
+
+    <div class="search-box">
+      <input type="text" placeholder="Cari game atau produk...">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-box">
+      <h1 style="margin-bottom: 10px;">Formulir Pembelian Instan</h1>
+      <p style="color: #666;">Isi data akun Anda, pilih nominal item yang diinginkan, dan selesaikan pembayaran dalam hitungan detik.</p>
+    </div>
+
+    <div class="grid-topup">
+      
+      <div class="left-section">
+        <div class="section-box">
+          <h2>1. Pilih Game</h2>
+          <div class="form-group" style="margin-top: 15px;">
+            <label for="selectGame">Game</label>
+            <select id="selectGame">
+              <option value="">-- Pilih Game Kamu --</option>
+              <option value="ml">Mobile Legends</option>
+              <option value="ff">Free Fire</option>
+              <option value="pubg">PUBG Mobile</option>
+              <option value="gi">Genshin Impact</option>
+              <option value="valorant">Valorant</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="section-box" style="margin-top: 20px;">
+          <h2>2. Masukkan ID Akun</h2>
+          <div class="form-group" style="margin-top: 15px;">
+            <label for="idGame">ID Game</label>
+            <input type="text" id="idGame" placeholder="Masukkan ID Game kamu">
+          </div>
+          <div class="form-group">
+            <label for="serverGame">Server (Opsional)</label>
+            <select id="serverGame">
+              <option value="">Pilih Server</option>
+              <option value="asia">Asia</option>
+              <option value="global">Global</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-section">
+        <div class="section-box">
+          <h2>3. Pilih Nominal Item</h2>
+          <div class="nominal-grid">
+            <div class="nominal-item">
+              <h4>50 Diamonds / VP</h4>
+              <p>Rp 15.000</p>
+            </div>
+            <div class="nominal-item">
+              <h4>100 Diamonds / VP</h4>
+              <p>Rp 30.000</p>
+            </div>
+            <div class="nominal-item">
+              <h4>250 Diamonds / VP</h4>
+              <p>Rp 73.000</p>
+            </div>
+            <div class="nominal-item">
+              <h4>500 Diamonds / VP</h4>
+              <p>Rp 145.000</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-box" style="margin-top: 20px;">
+          <h2>4. Metode Pembayaran</h2>
+          <div class="form-group" style="margin-top: 15px;">
+            <select id="paymentMethod">
+              <option value="">Pilih Metode Pembayaran</option>
+              <option value="ewallet">E-Wallet (Dana, OVO, GOPAY)</option>
+              <option value="bank">Transfer Bank (BCA, Mandiri, BNI)</option>
+            </select>
+          </div>
+
+          <div class="info-note" style="margin-bottom: 20px;">
+            <i class="fa-solid fa-circle-info"></i>
+            <p>Sistem kami bekerja 24 jam otomatis. Harap pastikan data game sudah sesuai.</p>
+          </div>
+
+          <button class="btn" style="width: 100%; padding: 12px; font-weight: bold;">Beli Sekarang</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <h2>B-GAMES</h2>
+    <p>Platform top up game terpercaya.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

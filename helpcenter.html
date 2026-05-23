@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Center - B-GAMES</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    /* Style tambahan khusus halaman Bantuan */
+    .faq-item {
+      border-bottom: 1px solid #eee;
+      padding: 15px 0;
+    }
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+    .faq-item h4 {
+      color: #007bff;
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .contact-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 15px;
+    }
+    .contact-card {
+      border: 1px solid #eee;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      background: #fafafa;
+    }
+    .contact-card i {
+      font-size: 35px;
+      margin-bottom: 10px;
+    }
+    .contact-card.wa i { color: #25d366; }
+    .contact-card.mail i { color: #dc3545; }
+
+    @media(max-width: 900px) {
+      .contact-cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+        <img src="asset/logo.png" alt="logo">
+      <div>
+        <h2>B-GAMES</h2>
+        <p>TOP UP GAME</p>
+      </div>
+    </div>
+
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="topup.html">Top Up</a>
+      <a href="#">Promo</a>
+      <a href="#">Riwayat</a>
+      <a href="helpcenter.html" class="active">Bantuan</a>
+    </nav>
+
+    <div class="search-box">
+      <input type="text" placeholder="Cari game atau produk...">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-box" style="text-align: center; padding: 40px 20px;">
+      <h1>Ada yang bisa kami bantu?</h1>
+      <p style="color: #666; margin-top: 5px;">Cari solusi instan di FAQ bawah ini atau hubungi layanan pelanggan kami.</p>
+    </div>
+
+    <div class="content-grid">
+      
+      <div class="left-content">
+        <div class="section-box">
+          <h2>Pertanyaan yang Sering Diajukan (FAQ)</h2>
+          <div style="margin-top: 15px;">
+            
+            <div class="faq-item">
+              <h4><i class="fa-solid fa-circle-question"></i> Berapa lama proses top up?</h4>
+              <p>Proses pengisian item game di B-GAMES dilakukan secara instan dan otomatis berdurasi 1-3 menit setelah pembayaran Anda terverifikasi oleh sistem.</p>
+            </div>
+
+            <div class="faq-item">
+              <h4><i class="fa-solid fa-circle-question"></i> Bagaimana jika salah memasukkan ID Game?</h4>
+              <p>Sesuai dengan ketentuan layanan, kesalahan pengisian ID akun oleh pengguna sepenuhnya menjadi tanggung jawab pembeli. Pastikan cek ulang sebelum menekan tombol beli.</p>
+            </div>
+
+            <div class="faq-item">
+              <h4><i class="fa-solid fa-circle-question"></i> Apakah metode pembayaran e-wallet aman?</h4>
+              <p>Sangat aman. Kami menggunakan sistem enkripsi payment gateway resmi sehingga setiap riwayat transaksi Anda terlindungi dengan ketat.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="right-content">
+        <div class="section-box">
+          <h2>Hubungi Kami</h2>
+          <p style="font-size: 13px; color: #666;">Jika kendala belum teratasi, hubungi tim support operasional kami:</p>
+          
+          <div class="contact-cards">
+            <div class="contact-card wa">
+              <i class="fa-brands fa-whatsapp"></i>
+              <h4>WhatsApp</h4>
+              <p style="font-size: 12px; margin-bottom: 10px;">Respons Cepat</p>
+              <a href="#" class="btn" style="padding: 5px 10px; font-size: 12px;">Chat WA</a>
+            </div>
+
+            <div class="contact-card mail">
+              <i class="fa-solid fa-envelope"></i>
+              <h4>Email</h4>
+              <p style="font-size: 12px; margin-bottom: 10px;">24/7 Support</p>
+              <a href="#" class="btn" style="padding: 5px 10px; font-size: 12px;">Kirim Email</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <h2>B-GAMES</h2>
+    <p>Platform top up game terpercaya.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

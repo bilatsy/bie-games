@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>B-GAMES</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <img src="asset/logo.png" alt="logo">
+      <div>
+        <h2>B-GAMES</h2>
+        <p>TOP UP GAME</p>
+      </div>
+    </div>
+
+    <nav>
+      <a href="#" class="active">Beranda</a>
+      <a href="topup.html">Top Up</a>
+      <a href="#">Promo</a>
+      <a href="#">Riwayat</a>
+      <a href="helpcenter.html">Bantuan</a>
+    </nav>
+
+    <div class="search-box">
+      <input type="text" placeholder="Cari game atau produk...">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Top Up Game</h1>
+        <p>Mudah, Cepat, Aman & Terpercaya!</p>
+        <ul>
+          <li><i class="fa-solid fa-circle-check"></i> Proses instan</li>
+          <li><i class="fa-solid fa-circle-check"></i> Pembayaran aman</li>
+          <li><i class="fa-solid fa-circle-check"></i> Harga terbaik</li>
+        </ul>
+      </div>
+
+      <div class="hero-images-grid">
+        <div class="hero-slider-inner">
+          <img src="asset/hsatu.jpg" alt="Promo 1" class="slide active">
+          <img src="asset/hdua.jpg" alt="Promo 2" class="slide">
+          <img src="asset/htiga.jpg" alt="Promo 3" class="slide">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-box">
+      <div class="section-header">
+        <h2>Shop by Category</h2>
+        <a href="category.html" class="btn">Lihat Semua</a>
+      </div>
+
+      <div class="category-container">
+        <button class="scroll-btn left" onclick="scrollLeftCategory()">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="category-scroll" id="categoryScroll">
+          <div class="game-card">
+            <img src="asset/ml.jpg" alt="Mobile Legends" class="game-img">
+            <p>Mobile Legends</p>
+          </div>
+
+          <div class="game-card">
+            <img src="asset/ff.jpg" alt="Free Fire" class="game-img">
+            <p>Free Fire</p>
+          </div>
+
+          <div class="game-card">
+            <img src="asset/pubg.jpg" alt="PUBG" class="game-img">
+            <p>PUBG Mobile</p>
+          </div>
+
+          <div class="game-card">
+            <img src="asset/gi.jpg" alt="Genshin" class="game-img">
+            <p>Genshin Impact</p>
+          </div>
+
+          <div class="game-card">
+            <img src="asset/valorant.jpg" alt="Valorant" class="game-img">
+            <p>Valorant</p>
+          </div>
+
+          <div class="game-card">
+            <img src="asset/roblox.jpg" alt="Roblox" class="game-img">
+            <p>Roblox</p>
+          </div>
+
+          <div class="game-card">
+            <img src="asset/hsr.jpg" alt="Honkai" class="game-img">
+            <p>Honkai Star Rail</p>
+          </div>
+
+          <div class="game-card">
+            <img src="asset/cod.jpg" alt="cod" class="game-img">
+            <p>COD Mobile</p>
+          </div>
+        </div>
+
+        <button class="scroll-btn right" onclick="scrollRightCategory()">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+    </section>
+
+    <section class="content-grid">
+
+      <div class="left-content">
+        <div class="section-box">
+          <h2>2. Masukkan ID</h2>
+          
+          <div class="form-group">
+            <label for="idGame">ID Game</label>
+            <input type="text" id="idGame" placeholder="Masukkan ID Game kamu">
+          </div>
+
+          <div class="form-group">
+            <label for="serverGame">Server (Opsional)</label>
+            <select id="serverGame">
+              <option value="">Pilih Server</option>
+              <option value="asia">Asia</option>
+              <option value="global">Global</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="serverGame">Metode Pembayaran</label>
+            <select id="serverGame">
+              <option value="">Pilih Metode Pembayaran</option>
+              <option value="asia">E-Wallet</option>
+              <option value="global">Transfer Bank</option>
+            </select>
+          </div>
+
+          <div class="info-note">
+            <i class="fa-solid fa-circle-info"></i>
+            <p>Pastikan ID yang kamu masukkan benar. Top up akan dikirim ke ID tersebut.</p>
+          </div>
+        </div>
+
+        <div class="section-box" style="margin-top: 20px;">
+          <div class="help-box">
+            <div>
+              <h2>Help Center</h2>
+              <p>Butuh bantuan? Kami siap membantu!</p>
+            </div>
+            <a href="helpcenter.html" class="btn">Buka</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-content">
+        <div class="section-box">
+          <h2>Kenapa Top Up di B-GAMES?</h2>
+          <div class="feature-grid">
+            <div class="feature">
+              <i class="fa-solid fa-bolt"></i>
+              <h4>Proses Instan</h4>
+              <p>Top up langsung masuk</p>
+            </div>
+            <div class="feature">
+              <i class="fa-solid fa-shield"></i>
+              <h4>Aman</h4>
+              <p>Sistem terpercaya</p>
+            </div>
+            <div class="feature">
+              <i class="fa-solid fa-tags"></i>
+              <h4>Harga Terbaik</h4>
+              <p>Banyak promo menarik</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-box">
+          <div class="promo-card">
+            <div>
+              <h2>Promo Spesial Hari Ini!</h2>
+              <h1 class="promo-discount">20%</h1>
+              <button class="btn">Lihat Promo</button>
+            </div>
+            <img src="asset/duapuluh.png" alt="Promo Game" class="promo-img">
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    <h2>B-GAMES</h2>
+    <p>Platform top up game terpercaya.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
